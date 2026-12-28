@@ -71,6 +71,9 @@ article {
   grid-template-columns: auto 1fr;
   grid-template-rows: auto 1fr auto;
   gap: .6rem 1.5rem;
+}
+
+article, .policy-layout > *, .support section {
   padding: clamp(1.4rem, 2.5vw, 2rem);
   background: white;
   border: 1px solid var(--line);
@@ -99,12 +102,39 @@ article span { margin-top: .75rem; font-size: .9rem; }
 
 footer { border-top: 1px solid var(--line); margin-top: 2.5rem; color: #56655f; }
 
+.policy em, .support em { display: inline; }
+.policy .intro p { max-width: min(34rem, 75%); }
+.policy-layout {
+  display: grid;
+  grid-template-columns: minmax(20rem, 1fr) 2fr;
+  align-items: start;
+  gap: 1.35rem;
+}
+
+.policy ul {
+  display: grid;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
+}
+
+.policy li { display: flex; align-items: center; gap: .85rem; font-weight: 500; }
+.policy li img { width: 2.5rem; height: 2.5rem; flex: none; }
+.policy h2 { margin-bottom: .5rem; }
+.policy h3 { margin: 1.4rem 0 .4rem; color: var(--green); font-size: 1.1rem; }
+.policy p + p { margin-top: .8rem; }
+.policy section + section { margin-top: 1.4rem; padding-top: 1.4rem; border-top: 1px solid var(--line); }
+.policy a, .support .intro a { color: var(--green); text-decoration: underline; text-underline-offset: .2em; }
+
 @media (max-width: 62rem) {
   .apps { grid-template-columns: 1fr; }
   .flight { width: 16%; top: 15%; }
 }
 
 @media (max-width: 48rem) {
+  .policy-layout { grid-template-columns: 1fr; }
+  .policy .intro p { max-width: none; }
   .flight { display: none; }
   .intro p { font-size: 1rem; }
   em { display: block; white-space: normal; }
@@ -116,3 +146,37 @@ footer { border-top: 1px solid var(--line); margin-top: 2.5rem; color: #56655f; 
   strong { font-size: 1rem; }
   header, footer { flex-wrap: wrap; font-size: .85rem; }
 }
+
+footer nav, .issue-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; }
+.support .apps { align-items: start; }
+.support h2 { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+.support h2 img { width: 3rem; height: 3rem; flex: none; }
+details { border-top: 1px solid var(--line); }
+summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: .9rem 0;
+  cursor: pointer;
+  font-weight: 500;
+  list-style: none;
+}
+summary::-webkit-details-marker { display: none; }
+summary::after {
+  content: "";
+  flex: none;
+  width: .45rem;
+  height: .45rem;
+  border: solid var(--green);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  margin-right: .3rem;
+}
+details[open] summary::after { transform: rotate(225deg); }
+summary:hover, details[open] summary { color: var(--green); }
+details p { padding-bottom: 1rem; }
+#issues { margin-top: 1.35rem; }
+#issues p { max-width: 78ch; margin-top: .75rem; }
+.issue-links { margin-top: 1.25rem; }
+#issues p:last-child { font-size: .9rem; }

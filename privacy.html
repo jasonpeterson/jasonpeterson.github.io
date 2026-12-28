@@ -5,29 +5,74 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Apps by @jasonwpeterson - Privacy Policy</title>
     <meta name="description" content="Privacy Policy for @jasonwpeterson's iOS apps">
+    <link rel="stylesheet" href="style.css">
   </head>
   <body>
-    <h1>Privacy Policy</h1>
-    <p>I build these apps as personal projects. I respect your privacy and keep data collection to a minimum.</p>
+    <header>
+      <a href="./"><strong>
+        <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+          <rect x="3" y="4" width="26" height="26" rx="8" fill="#a8c8af" transform="rotate(-13 16 17)"/>
+          <rect x="8" y="7" width="26" height="26" rx="8" fill="currentColor" transform="rotate(9 21 20)"/>
+          <path fill="white" d="M21 11Q22 19 30 20Q22 21 21 29Q20 21 12 20Q20 19 21 11"/>
+        </svg>
+        Jason Peterson
+      </strong></a>
+      <a class="external" href="https://apps.apple.com/developer/jason-peterson/id915753840">App Store</a>
+    </header>
+    <main class="policy">
+      <div class="intro">
+        <h1>Privacy <em>Policy</em></h1>
+        <p>I build these apps as personal projects. I respect your privacy and keep data collection to a minimum.</p>
+        <svg class="flight" viewBox="0 0 260 130" aria-hidden="true">
+          <path d="M5 102C55 122 139 99 137 53C135 16 78 46 103 78C131 112 191 69 222 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 7"/>
+          <path transform="translate(233 22) rotate(47)" fill="currentColor" d="M0-23Q4-23 4-10V-5L22 7V11L4 6L3 16L10 21V24L0 22L-10 24V21L-3 16L-4 6L-22 11V7L-4-5V-10Q-4-23 0-23"/>
+        </svg>
+      </div>
+      <div class="policy-layout">
+        <aside>
+          <p>This policy applies to the following apps.</p>
+          <ul>
+            <li><img src="icons/qotd.png" alt="" width="40" height="40">qotd – Quote of the Day</li>
+            <li><img src="icons/further.jpg" alt="" width="40" height="40">Further – Set a goal and go!</li>
+            <li><img src="icons/SkySweep.png" alt="" width="40" height="40">SkySweep – Backyard Planespotting</li>
+            <li><img src="icons/SolanoWeather.png" alt="" width="40" height="40">Solano Weather</li>
+          </ul>
+        </aside>
+        <div class="policy-text">
+          <section>
+            <h2>Your Information</h2>
+            <p>I don’t sell your personal information. My apps don’t include advertising or third-party tracking. SkySweep and Solano Weather send location requests directly to the services described below.</p>
+          </section>
+          <section>
+            <h2>Location</h2>
+            <p>You can change location access for each app in your device’s Settings. SkySweep needs your location to find nearby planes. Solano Weather can use a city or ZIP code instead.</p>
 
-    <p>This policy applies to the following apps.</p>
-    <ul>
-      <li>qotd – Quote of the Day</li>
-      <li>Further – Set a goal and go!</li>
-      <li>Skysweep – Backyard Planespotting</li>
-      <li>Solano Weather</li>
-    </ul>
+            <h3>SkySweep</h3>
+            <p>While the radar is active, SkySweep sends your latitude and longitude rounded to two decimal places, along with your search radius, to adsb.lol about every 10 seconds. The service uses that area to find aircraft. Your device calculates each plane’s distance and direction from you.</p>
+            <p>The <a href="https://www.adsb.lol/docs/privacy-license">adsb.lol privacy policy</a> says it keeps temporary logs for less than 30 days. It doesn’t specify whether those logs include the coordinates in aircraft searches.</p>
 
-    <h2>Your Information</h2>
-    <p>I don’t collect, store, or sell your personal information. My apps don’t include advertising or third-party tracking.</p>
-
-    <h2>Location</h2>
-    <p>Skysweep and Solano Weather use your location to show nearby aircraft and local weather. Your location is never stored or shared.</p>
-
-    <h2>Diagnostics</h2>
-    <p>Apple may collect anonymous diagnostic information, such as crash reports, depending on your device settings.</p>
-
-    <h2>Questions?</h2>
-    <p>If you have any questions, please visit my <a href="https://github.com/rattleandhum/rattleandhum.github.io/wiki">support page</a>.</p>
+            <h3>Solano Weather</h3>
+            <p>If you enter a city or ZIP code, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/LocationAwarenessPG/UsingGeocoders/UsingGeocoders.html">Apple’s location lookup service</a> converts your search into coordinates. Otherwise, the app uses your device’s location with your permission.</p>
+            <p>To find the right forecast area and nearby weather stations, Solano Weather sends the selected latitude and longitude rounded to four decimal places to the <a href="https://www.weather.gov/documentation/services-web-api">National Weather Service</a>. The app saves the latest weather and coordinates on your device so its widget can update the forecast even when the app is closed.</p>
+            <p>The coordinates are part of the request URL. The <a href="https://www.weather.gov/privacy/">National Weather Service website privacy policy</a> describes logging IP addresses and requested resources for traffic analysis and security. It doesn’t say how long the weather service keeps coordinates from app requests.</p>
+          </section>
+          <section>
+            <h2>Diagnostics</h2>
+            <p>Apple may collect anonymous diagnostic information, such as crash reports, depending on your device settings.</p>
+          </section>
+          <section>
+            <h2>Questions?</h2>
+            <p>If you have any questions, please visit my <a href="support.html">support page</a>.</p>
+          </section>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <span>@jasonwpeterson</span>
+      <nav aria-label="Footer">
+        <a href="support.html">Support</a>
+        <a href="./">← Back to apps</a>
+      </nav>
+    </footer>
   </body>
 </html>
