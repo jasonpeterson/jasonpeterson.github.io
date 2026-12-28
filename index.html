@@ -1,34 +1,63 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <meta charset="utf-8">
-    <title>Apps by @jasonwpeterson</title>
-    <meta name="description" content="Support page for the qotd and further iOS apps">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>iOS apps by Jason Peterson</title>
+    <meta name="description" content="Explore Jason Peterson’s independent iOS apps for tracking walks, finding a daily quote, spotting planes, and checking the weather.">
+    <link rel="stylesheet" href="style.css">
   </head>
-  <body> 
-		<h1>qotd - Quote of the Day</h1>
-		
-		<p><img src="./qotd-196.png" height="196" width="196" alt="qotd - Quote of the Day" /></p>
-
-		<h3>Version history</h3>
-		<ul>
-			<li>2019-09-07 v1.0 - Initial Release</li>
-		</ul>
-		
-
-		<h1>further - Set a goal and go!</h1>
-		
-		<p><img src="./further-196.png" height="196" width="196" alt="further - Set a goal and go!" /></p>
-
-		<h3>Version history</h3>
-		<ul>
-			<li>2020-06-17 v1.0 - Initial Release</li>
-		</ul>
-
-		<p>Available in the Apple iOS App Store</p>
-
-		<p><a href="./privacy.html">privacy policy</a></p>
-
-		<p>Twitter and iCloud at: @jasonwpeterson</p>
+  <body>
+    <header>
+      <strong>
+        <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+          <rect x="3" y="4" width="26" height="26" rx="8" fill="#a8c8af" transform="rotate(-13 16 17)"/>
+          <rect x="8" y="7" width="26" height="26" rx="8" fill="currentColor" transform="rotate(9 21 20)"/>
+          <path fill="white" d="M21 11Q22 19 30 20Q22 21 21 29Q20 21 12 20Q20 19 21 11"/>
+        </svg>
+        Jason Peterson
+      </strong>
+      <a class="external" href="https://apps.apple.com/developer/jason-peterson/id915753840">App Store</a>
+    </header>
+    <main>
+      <div class="intro">
+        <h1>Little apps for <em>everyday life.</em></h1>
+        <p>I’m Jason. I build iOS apps in my spare time for things I love doing.</p>
+        <svg class="flight" viewBox="0 0 260 130" aria-hidden="true">
+          <path d="M5 102C55 122 139 99 137 53C135 16 78 46 103 78C131 112 191 69 222 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 7"/>
+          <path transform="translate(233 22) rotate(47)" fill="currentColor" d="M0-23Q4-23 4-10V-5L22 7V11L4 6L3 16L10 21V24L0 22L-10 24V21L-3 16L-4 6L-22 11V7L-4-5V-10Q-4-23 0-23"/>
+        </svg>
+      </div>
+      <div class="apps">
+        <article>
+          <img src="icons/further.jpg" alt="" width="88" height="88">
+          <h2><a href="https://apps.apple.com/app/id1511814998">Further</a></h2>
+          <p>Set a daily step goal and see how far you’ve walked or run. Follow your streak with data from Apple Health.</p>
+          <span class="external" aria-hidden="true">View on App Store</span>
+        </article>
+        <article>
+          <img src="icons/qotd.png" alt="" width="88" height="88">
+          <h2><a href="https://apps.apple.com/app/id1479305296">qotd - Quote of the Day!</a></h2>
+          <p>Read a new quote each morning, save your favorites, and keep today’s words on your Home Screen.</p>
+          <span class="external" aria-hidden="true">View on App Store</span>
+        </article>
+        <article>
+          <img src="icons/SkySweep.png" alt="" width="88" height="88">
+          <h2>SkySweep</h2>
+          <p>Hear a plane overhead? Spot it on the radar and see how high it’s flying and which way it’s headed.</p>
+          <span class="pending">Awaiting App Store approval</span>
+        </article>
+        <article>
+          <img src="icons/SolanoWeather.png" alt="" width="88" height="88">
+          <h2>Solano Weather</h2>
+          <p>Plan your day with local conditions, hourly forecasts, and a look at the week ahead from the National Weather Service.</p>
+          <span class="pending">Awaiting App Store approval</span>
+        </article>
+      </div>
+    </main>
+    <footer>
+      <span>@jasonwpeterson</span>
+      <a href="privacy.html">Privacy policy</a>
+    </footer>
   </body>
 </html>
